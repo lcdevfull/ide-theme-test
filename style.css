@@ -1,0 +1,124 @@
+/*
+ * Arquivo CSS de Teste
+ * Objetivo: Analisar a colorização de seletores, propriedades e valores.
+ */
+
+/* Variáveis CSS (Custom Properties) */
+:root {
+  --primary-color: #50fa7b;
+  --background-dark: #282a36;
+  --text-light: #f8f8f2;
+}
+
+/* ------------------ Reset Básico ------------------ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------ Estilos Globais ------------------ */
+
+body {
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  font-family: "Fira Code", monospace;
+  line-height: 1.6;
+  font-size: 16px;
+  height: 100vh;
+}
+
+/* ------------------ Header e Navegação ------------------ */
+
+#main-header {
+  background-color: rgba(68, 71, 90, 0.5); /* Cor com opacidade */
+  padding: 20px 40px;
+  border-bottom: 3px solid var(--primary-color);
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav li a {
+  text-decoration: none;
+  color: #bd93f9; /* Uma cor roxa de destaque */
+  transition: color 0.3s ease-in-out;
+}
+
+.main-nav li a:hover {
+  color: var(--primary-color);
+  text-shadow: 0 0 5px rgba(80, 250, 123, 0.5);
+}
+
+.main-nav li.active a {
+  font-weight: bold;
+  border-bottom: 2px dashed #ff79c6; /* Cor rosa/magenta */
+}
+
+/* ------------------ Seções de Conteúdo ------------------ */
+
+.hero-section {
+  padding: 50px;
+  text-align: center;
+  border-radius: 8px;
+  margin: 30px auto;
+  width: 80%;
+}
+
+.hero-section h2 {
+  color: #ffb86c; /* Cor laranja */
+  margin-bottom: 15px;
+}
+
+.cta-button {
+  background-color: var(--primary-color);
+  color: var(--background-dark);
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cta-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ------------------ Formulário e Elementos ------------------ */
+
+form fieldset {
+  border: 1px solid #6272a4; /* Cor mais suave */
+  padding: 20px;
+  margin-top: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background: #44475a;
+  border: 1px solid #6272a4;
+  color: var(--text-light);
+}
+
+/* ------------------ Media Queries ------------------ */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  #main-header {
+    padding: 15px 20px;
+  }
+}
+
+/* ------------------ Final do Arquivo ------------------ */

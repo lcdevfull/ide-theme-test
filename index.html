@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="style.css">
+   <title>Estrutura de Teste de Tema</title>
+</head>
+
+<body>
+   <header id="main-header">
+      <h1>Título Principal da Página</h1>
+      <nav class="main-nav">
+         <ul>
+            <li class="active"><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#contact">Contato</a></li>
+         </ul>
+      </nav>
+   </header>
+
+   <main role="main">
+      <section class="hero-section" data-section-id="1">
+         <h2>Seção de Destaque</h2>
+         <p>Este é um parágrafo de texto simples para testar a cor do texto padrão.</p>
+         <button class="cta-button" disabled>Botão Desabilitado</button>
+         <a href="#" target="_blank" rel="noopener noreferrer">Link de Exemplo</a>
+      </section>
+
+      <article class="content-article">
+         <h3>Subtítulo de Conteúdo</h3>
+         <p>
+            O HTML, ou HyperText Markup Language, é a espinha dorsal de qualquer
+            página web. Ele define a estrutura e o significado do conteúdo.
+         </p>
+         <pre>
+                &lt;div class="code-example"&gt;
+                    &lt;p&gt;Exemplo de Código&lt;/p&gt;
+                &lt;/div&gt;
+            </pre>
+
+         <form action="/submit" method="post">
+            <fieldset>
+               <legend>Dados Pessoais</legend>
+               <label for="nome">Nome:</label>
+               <input type="text" id="nome" name="nome" required>
+
+               <label for="email">Email:</label>
+               <input type="email" id="email" name="email" placeholder="seu@email.com">
+
+               <input type="checkbox" id="newsletter" checked>
+               <label for="newsletter">Assinar Newsletter</label>
+
+               <textarea name="message" rows="5" cols="50">
+                        Insira sua mensagem aqui...
+                    </textarea>
+
+               <select name="country">
+                  <option value="br" selected>Brasil</option>
+                  <option value="us">EUA</option>
+               </select>
+
+               <button type="submit">Enviar Formulário</button>
+            </fieldset>
+         </form>
+      </article>
+   </main>
+
+   <script>
+      // Conteúdo JavaScript embutido para testar cores
+      const element = document.getElementById('main-header');
+      let counter = 0;
+
+      function updateCounter() {
+         counter += 1;
+         console.log('Contador atualizado:', counter);
+      }
+
+      if (element) {
+         element.addEventListener('click', () => {
+            updateCounter();
+            const message = "O cabeçalho foi clicado!";
+            alert(message);
+         });
+      }
+   </script>
+
+   <footer>
+      <small>&copy; 2025 Teste de Tema.</small>
+   </footer>
+</body>
+
+</html>
